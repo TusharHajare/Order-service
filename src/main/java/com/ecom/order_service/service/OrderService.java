@@ -52,15 +52,4 @@ public class OrderService
                          obj.getQuantity()))
                 .toList();
     }
-//    public OrderDtos createOrder(OrderDtos orderDtos)
-//    {
-//         Order order = modelMapper.map(orderDtos, Order.class);
-//
-////         OrderDtos orderDtos1 = new OrderDtos();
-////         orderDtos1.setQuantity(order.getQuantity());
-//
-//         Order order1 = orderRepository.save(order);
-//         OrderDtos orderDtos1 = modelMapper.map(order1, OrderDtos.class);
-//         return orderDtos1;
-//    }
 }
